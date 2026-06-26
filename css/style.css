@@ -1,0 +1,28 @@
+#exemplo-background {
+  background-image: url(../img/background.png);
+  background-size: cover; /* Faz a imagem cobrir todo o espaço disponível */
+  height: 900px; /* definir uma altura */
+}
+
+.form{
+    font-family: Arial, Helvetica, sans-serif;
+    background: white;
+    height: 500px;
+    width: 350px;
+    padding: 80px;
+    border-radius: 37px;
+    border: 20px solid rgb(38, 38, 38);
+    box-shadow: 80px 80px 80px #000001;
+    display: flex;
+    flex-direction: column;
+    margin-left: 500px;
+}
+
+#tituloform{
+    text-align: center;
+    margin-top: -20px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #0015FF;
+    font-family: Arial, Helvetica, sans-serif;
+}
