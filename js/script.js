@@ -8,3 +8,7 @@ function mudar_text() {
 function mudar_cor() {
     window.document.getElementById("tituloform").style.color = "red";
 }
+
+function mudar_cor2() {
+    window.document.getElementById("tituloform").style.color = "blue";
+}
